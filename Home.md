@@ -1,1 +1,1 @@
-**Need statement**:- A man in Hubballi
+**Need statement**:- A man in Hubballi is facing shortage of human labour to clean the floor. They wish to automate this process by installing floor cleaning bots in the mall. There is need to design a robot which helps in maintaining cleanliness in the mall
